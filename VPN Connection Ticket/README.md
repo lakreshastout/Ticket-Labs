@@ -105,6 +105,6 @@ The password reset requirement was enforced and authentication was verified by s
 
 The ticketing system was updated with investigation findings, root cause, and resolution details. The user was notified of the password reset and instructed to create a new password upon login to restore access to VPN and company resources.
 
-![Resolution response](images/investigation-and-resolution-responce.png)
+![investigation and resolution responce](images/investigation-and-resolution-responce.png)
 
-![Exit user account](images/resolution-message-to-user.png)
+![Resolution message to user](images/resolution-message-to-user.png)
