@@ -24,35 +24,35 @@ The ticket was submitted by the user reporting inability to connect to VPN. The 
 
 This established the initial problem and confirmed the issue was related to remote access.
 
-![User Ticket](VPN Connection Ticket/images/orginal user ticket .png)
+![User Ticket](images/orginal-user-ticket.png)
 
 # User Error Message
 The user provided a screenshot showing the authentication failure message. This helped confirm the issue occurred during login and suggested a credential related problem.
 
 This information narrowed the scope of the investigation to authentication or account related causes.
 
-![User error message](VPN Connection Ticket/images/user error message image.png)
+![User error message](images/user-error-message-image.png)
 
 # Initial Response to User
 An acknowledgement was sent to the user requesting additional troubleshooting information. This step ensured communication was established and allowed the investigation to proceed with more accurate details.
 
 Maintaining communication with the user helps reduce downtime and provides clarity during troubleshooting.
 
-![First response to user](VPN Connection Ticket/images/First response to user.png)
+![First response to user](images/First-response-to-user.png)
 
 # User Follow Up Response
 Additional information was requested from the user to determine whether the issue was related to connectivity or authentication. The user confirmed internet access was working and the error appeared after entering credentials.
 
 This confirmed the issue was isolated to authentication and not general network connectivity.
 
-![User response](VPN Connection Ticket/images/user response.png)
+![User response](images/user-response.png)
 
 # Triage Notes
 Initial triage was performed to categorize the issue and determine impact. The ticket was identified as a VPN authentication issue affecting a single user. Priority was set accordingly and troubleshooting began.
 
 This step established scope, priority, and direction for investigation.
 
-![Triage note](VPN Connection Ticket/images/triage note.png)
+![Triage note](images/triage-note.png)
 
 ---
 
@@ -83,15 +83,15 @@ After verifying successful authentication, the user session was exited to return
 
 The password was then set to expire again so the user would be prompted to create a new password at next login. This ensures the user can securely set their own credentials.
 
-![Password status](VPN Connection Ticket/images/password status.png)
+![Password status](images/password-status.png)
 
-![Forced password change](VPN Connection Ticket/images/forced password change .png)
+![Forced password change](images/forced-password-change.png)
 
-![testing password](VPN Connection Ticket/images/forced password change .png)
+![testing password](images/forced-password-change.png)
 
-![Exit user account](VPN Connection Ticket/images/exit user account .png)
+![Exit user account](images/exit-user-account.png)
 
-![User needs to create new password](VPN Connection Ticket/images/user now has to creat new password .png)
+![User needs to create new password](images/user-now-has-to-creat-new-password.png)
 
 ---
 
@@ -105,6 +105,6 @@ The password reset requirement was enforced and authentication was verified by s
 
 The ticketing system was updated with investigation findings, root cause, and resolution details. The user was notified of the password reset and instructed to create a new password upon login to restore access to VPN and company resources.
 
-![Resolution response](VPN Connection Ticket/images/investigation and resolution responce .png)
+![Resolution response](images/investigation-and-resolution-responce.png)
 
-![Exit user account](VPN Connection Ticket/images/resolution message to user .png)
+![Exit user account](images/resolution-message-to-user.png)
