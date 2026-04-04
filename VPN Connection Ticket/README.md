@@ -107,4 +107,5 @@ The ticketing system was updated with investigation findings, root cause, and re
 
 ![investigation and resolution responce](images/investigation-and-resolution-responce.png)
 
+
 ![Resolution message to user](images/resolution-message-to-user.png)
